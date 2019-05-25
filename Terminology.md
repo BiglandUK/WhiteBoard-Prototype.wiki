@@ -26,13 +26,13 @@ Objects can be created by Tools, or can be imported images.
 
 Videos and music files should also be catered for, as well as links.
 
-##2.4	Properties
+## 2.4	Properties
 Properties allow objects to be interacted with and to interact with each other, triggering effects and giving some basic animation to the screen.
 
-###2.4.1	Object Properties
+### 2.4.1	Object Properties
 Properties can be assigned to Objects, turning them into specialised tools. An Object assigned with “Deleter” and “Container” properties can turn it into a recycle bin, where objects are discarded and can be recovered.
 
-###2.4.2	Board Properties
+### 2.4.2	Board Properties
 Properties affecting all objects on a particular board.
 
 A board can have a grid, allowing snap to grid functions.
@@ -41,8 +41,8 @@ A board has a friction value, allowing objects to skate across it or stick rigid
 
 Multiple boards can have their properties set simultaneously, doing away with the need for Global Properties.
 
-##2.5	File
+## 2.5	File
 A collection of boards. The saved file.
 
-##2.6	Palette
+## 2.6	Palette
 The collection of tools, colour picker and objects that can be applied to a board.
