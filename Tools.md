@@ -54,49 +54,71 @@ Shapes defined by radii. Can be set to a circle or an ellipse. Can also be set t
 *	Circle – a radius
 *	Ellipse – two radii
 *	Part circle – a radius, 2 angles for each “arm”
+
 ## 4.5	Fill Tool
 The ol’ bucket o’ paint can fill in closed areas of lines, pen annotations and change existing colours.
 Fills can be:
-•	Solid
-•	Gradient (2 or more colours)
-•	Patterned / images ???
+* Solid
+* Gradient (2 or more colours)
+* Patterned / images ???
+
 As with colour, the transparency setting is available for this too.
-4.6	Slice/Glue Tool
+
+## 4.6	Slice/Glue Tool
 The ability to slice apart an object into two or join two into one would be good.
-4.7	Text Tool
+
+## 4.7	Text Tool
 Creates a text object.
+
 A text object is a block of text, which can include:
-•	Multiple paragraphs.
-•	Bullets or numbered points.
-•	Different styles, decorations and colours.
-•	Different fonts and sizes.
-•	A background colour (or none).
-•	A transparency level.
-•	An outline (with similar settings to a line object).
+*	Multiple paragraphs.
+*	Bullets or numbered points.
+*	Different styles, decorations and colours.
+*	Different fonts and sizes.
+*	A background colour (or none).
+*	A transparency level.
+*	An outline (with similar settings to a line object).
+
 So a “text object” is probably a collection of text objects, on a low level.
+
 However, it should also be able to contain annotation – see below.
-4.7.1	Text Edits
+
+### 4.7.1	Text Edits
 Editing text, such as highlights, should be automatically attached to the text, so that if the text moves the highlights move with it. In this way, a text object should grow to join with annotations.
+
 This could be done with a (on by default) property that automatically groups with any object overlapping it. So, highlights and pen marks are automatically grouped.
-4.7.2	Text Frames
+
+### 4.7.2	Text Frames
 ActivInspire has a slightly irritating text frame. When first typing, the frame expands to contain the text. Subsequent edits stick to that frame size, so it must be manually expanded to accommodate if you want to avoid word wrapping.
+
 Instead, make the “expand frame” drag point into a toggle that switches between locked and unlocked. When unlocked, the frame still expands when new content is added. When locked, it must be manually dragged to alter the text flow and avoid automatic word wrapping.
-4.7.3	Text Selection
+
+### 4.7.3	Text Selection
 In ActivInspire, double clicking existing text switches to edit mode. This also adds a toolbar to the top of the screen and pushes everything downwards in a jarring visual effect. Once in edit mode, double clicking will select a word and triple clicking selects a line. Click and drag selects multiple lines. Dragging on selected text produces a duplicate object of that text.
+
 Possible alternative: Click to select a section of text. The entire frame is surrounded by a frame.
  
 While selected, hovering over individual words will make them highlight in some way.
  
 Clicking on a highlighted word selects that word.
+
 Different tools might then be enacted upon the word – e.g. copying it, removing it from the frame into its own, etc.
-4.8	Table tool
+
+## 4.8	Table tool
 To draw out tables really easily. Mainly visual – does not have Excel or Word-like properties.
+
 The resulting cells can store an object, which will move with the table. If too large for a cell, the overhanging parts will be hidden (meaning the cells are draw from left to right, top to bottom).
+
 When active:
+
 Click and drag out a rectangle. The table sets up a particular number of rows and columns by default, which grow as the table grows.
+
 Columns and rows can be added/removed in two ways – either adding/removing ones on/from the existing table, or changing the size of divisions on the existing table (size doesn’t change).
+
 Individual rows / columns can be resized manually.
-4.9	Undo/Redo
+
+## 4.9	Undo/Redo
 It has to be possible to reverse changes and reapply changes.
-4.10	Other tools
+
+## 4.10	Other tools
 There needs to be options for clearing the page, etc. too, as well as general colour and thickness settings.
