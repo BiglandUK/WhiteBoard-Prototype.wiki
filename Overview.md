@@ -6,7 +6,7 @@ It won’t have the slide and text animation features of PowerPoint, but should 
 
 Ideally, it will have features for both single touch and multiple touch screens.
 
-## 1.1	Issues with existing software
+## 1.1 Issues with existing software
 ### 1.1.1	Too many tools
 ActivInspire has a cluttered toolbox. For example, its Shape tool gives the option for 21 different types of line and 26 different 2D shapes – most of which won’t be needed in 90% of cases.
 
