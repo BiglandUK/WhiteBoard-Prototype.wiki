@@ -1,6 +1,3 @@
-Welcome to the WhiteBoard-Prototype wiki!
-
-# 1 Overview
 Software that allows easier creation of interactive on-screen resources. It should make it easier to create tables, move objects about, be able to accomplish more, more intuitively.
 
 Like ActivInspire, without the limitations. But, to some extent, like a basic PowerPoint, in that it can easily show text and graphics, gradually revealing in sequence, but having options for more variability.
