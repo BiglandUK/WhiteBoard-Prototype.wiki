@@ -14,15 +14,13 @@ The Board is finite in size. It has the Friction Property set low, so that objec
 
 All objects have the Position & Movement Properties. – DONE – the interaction between these and the Mouse cursor is controlled by a managing class, SysMovement.
 
-RED: One object has the Bounce property but no Motor, so can be manually “flicked” around the board. – DONE – currently, all objects are doing this.
+RED: One object has the Bounce property but no Motor, so can be manually “flicked” around the board. – DONE
 
-YELLOW: One object has a Motor Sub-Property. This object should stop when it hits the Board edge. – might reevaluate the Bounce behaviour. TO TEST
+YELLOW: One object has a Motor Sub-Property. This object should stop when it hits the Board edge. DONE
 
-GREEN: One object has a Motor Sub-Property and a Bounce Property. This object should rebound from the Board edge and continue moving. DONE – the Motor is an object that can be optionally created within the MovementProperty object.
+GREEN: One object has a Motor Sub-Property and a Bounce Property. This object should rebound from the Board edge and continue moving. DONE
 
-BLUE: One object has a Motor Property set to Pulse, and a Bounce Property. – TO TEST
-
-MOTOR – created a PropulsionMotor class, which is created within the MovementProperty class. The constant motor is working, along with Pulse set to a time factor. But it slows down too quickly, so might be nice to add a feature where, instead of a one-off pulse, it actually *runs* for a period of time too. Acceleration (along with min speed pulse – might be related) isn’t working – need to review how acceleration should be implemented.
+BLUE: One object has a Motor Property set to Pulse, and a Bounce Property. – DONE
 
 ## 11.2	Stage 2
 The Board object is defined and implemented.
