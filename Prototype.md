@@ -23,16 +23,18 @@ GREEN: One object has a Motor Sub-Property and a Bounce Property. This object sh
 BLUE: One object has a Motor Property set to Pulse, and a Bounce Property. – DONE
 
 ## 11.2	Stage 2
-The Board object is defined and implemented.
+Which of these should be in stage 2?
 
-Two layers – objects can be moved between layers.
+* Rectangular objects as well as circles are possible.
+* Two layers – objects can be moved between layers.
+* Different frictions can be applied, and objects on layers above react to frictions on layers below.
+* Objects can be grouped, but retain their separate layer setting.
+* When grouped, some properties are combined, some are retained by their respective objects, and some are superseded by the “lead” object.
+* An object can be replicated and, if a group, all objects are duplicated.
+* Objects can bounce off each other (resolve the Bounce/Solid/Elasticity setting).
 
-Different frictions can be applied, and objects on layers above react to frictions on layers below.
-
-Objects can be grouped, but retain their separate layer setting.
-
-When grouped, some properties are combined, some are retained by their respective objects, and some are superseded by the “lead” object.
-
-An object can be replicated and, if a group, all objects are duplicated.
-
-Objects can bounce off each other (resolve the Bounce/Solid/Elasticity setting).
+1. Some rectangular objects are created, but are placed on a lower layer.
+2. The circular objects from stage 1 are on an upper layer.
+3. The upper layer objects can bounce off each other, but not bounce off any rectangular object on the lower layer.
+4. The rectangles have a Friction property, which affects objects on the upper layer - some cause an object to stop altogether.
+5. Bounce in MovementProperty is expanded to other possible reactions to the board edge. Each edge has a Stop, Slide, Bounce, Wrap or NoReaction setting. Stop means the object stops dead. Slide means its velocity in that direction only stops (causing it to possibly slide along the boundary if it still has velocity in the other dimension). Bounce means it bounces (as it currently works). Wrap means the object appears on the opposite side (a la old arcade games). NoReaction means the object effectively keeps moving.
