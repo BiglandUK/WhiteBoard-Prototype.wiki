@@ -12,7 +12,7 @@ For tidier storage, multiple palettes are available for storing and organising a
 
 Ideally, these will be easy to search and locate different objects, perhaps using tags, categories, etc.
 
-##3.3	File Palette
+## 3.3	File Palette
 A file palette is stored with a particular file. This is available throughout the various boards. Objects and Buttons on here are expected to be of use while developing and delivering the series of boards in this file.
 
 ## 3.4	Board Palette
